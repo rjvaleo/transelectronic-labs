@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn | Transelectronic Labs</title>
+<meta name="description" content="A small live class on AI with RJ Valeo.">
+<link rel="canonical" href="https://transelectroniclabs.com/learn/">
+<meta property="og:title" content="Learn | Transelectronic Labs">
+<meta property="og:description" content="A small live class on AI with RJ Valeo.">
+<meta property="og:url" content="https://transelectroniclabs.com/learn/">
+<meta property="og:image" content="https://transelectroniclabs.com/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../city.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+</head>
+<body class="in">
+<h1 class="vh">Transelectronic Labs</h1>
+<canvas id="c" aria-hidden="true"></canvas>
+<img id="flat" src="../assets/logo.png" alt="">
+<nav id="nav" aria-label="Main"><a href="../play/" data-go="play">Play</a><a href="../watch/" data-go="watch">Watch</a><a href="../listen/" data-go="listen">Listen</a><a href="../research/" data-go="research">Research</a><a href="../learn/" data-go="learn">Learn</a><a href="../about/" data-go="about">About</a></nav>
+<button id="snd" type="button">Turn the sound on</button>
+<div id="top" hidden><a class="lg" href="../" data-go=""><img src="../assets/logo.png" alt="Transelectronic Labs, home"></a><a class="bk" href="../" data-go="">Back to the city</a></div>
+<section class="room" id="r-play" hidden><h2 tabindex="-1">Play</h2><div class="names"></div><div class="say"><p aria-live="polite"></p><a class="act" rel="noopener"></a></div></section>
+<section class="room" id="r-watch" hidden><h2 tabindex="-1">Watch</h2><div class="names"></div><div class="say"><p aria-live="polite"></p><a class="act" rel="noopener"></a></div><a class="more" href="https://www.youtube.com/@transelectroniclabs" target="_blank" rel="noopener">More than 300 more on YouTube</a></section>
+<section class="room" id="r-listen" hidden>
+  <h2 tabindex="-1">One of these is RJ. The other is a machine trained on RJ.</h2>
+  <div class="pads"><button type="button" class="pad" aria-pressed="false"><b aria-hidden="true">A</b><span>Play A</span></button><button type="button" class="pad" aria-pressed="false"><b aria-hidden="true">B</b><span>Play B</span></button></div>
+  <div class="foot"><p id="q"></p><div id="ask"><button type="button">A is RJ</button><button type="button">B is RJ</button></div><p id="res" role="status"></p><button type="button" id="next" hidden>Next track</button></div>
+</section>
+<section class="room" id="r-research" hidden><h2 tabindex="-1">Research</h2><div class="names"></div><div class="say"><p aria-live="polite"></p><a class="act" rel="noopener"></a></div></section>
+<section class="room talk" id="r-learn" hidden><h2 tabindex="-1">I do cool shit with AI. I’ll teach you how.</h2><p>A small live class. The first one is being planned now.</p></section>
+<section class="room talk" id="r-about" hidden><h2 tabindex="-1">It started in Bushwick</h2><p>In 2005 RJ founded BAPLab, a non-profit for electronic music and digital art in Brooklyn. It ran two festivals with more than 50 volunteers.</p><p>Transelectronic Labs is where RJ builds now: instruments, games, films and AI experiments.</p><p class="out"><a href="https://thedigitalpolymath.com/">RJ’s portfolio</a><a href="https://rjvaleo.com/">Music</a><a href="https://www.youtube.com/@transelectroniclabs">YouTube</a><a href="https://github.com/rjvaleo">GitHub</a></p></section>
+<div id="show" hidden><div class="strip"><span id="st"></span><button type="button" id="shut">Close</button></div><div id="frame"></div></div>
+<script type="module" src="../rooms.js"></script>
+</body>
+</html>
