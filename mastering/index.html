@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://transelectroniclabs.com/mastering/">
+<title>Mastering | Transelectronic Labs</title>
+<meta name="description" content="Seven masters of one RJ Valeo track. Switch between them at the same moment.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="mastering.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<header>
+  <a class="lg" href="../"><img src="../assets/logo.png" alt="Transelectronic Labs, home"></a>
+  <nav aria-label="Mastering"><a href="#" id="t0" aria-current="page">Hear it</a><a href="#release" id="t1">Release it</a></nav>
+</header>
+<main id="hear">
+  <h1>AI is about automation. It’s not about making decisions.</h1>
+  <div id="takes" role="group" aria-label="Seven masters of the same track"></div>
+  <footer><button id="go" type="button">Play</button><label><input type="checkbox" id="same" checked> Same volume for all seven</label><span>40 seconds of t16 from Forgotten Science by RJ Valeo, December 2026</span></footer>
+</main>
+<main id="rel" hidden>
+  <h1>RJ decides. The machine does the work.</h1>
+  <ol id="lane"></ol>
+  <p>This is how old releases come down, get remastered and go back up on Io Records.</p>
+</main>
+<script type="module" src="mastering.js"></script>
+</body>
+</html>

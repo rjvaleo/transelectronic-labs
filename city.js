@@ -134,7 +134,7 @@ function size(){const w=innerWidth,h=innerHeight;gl.setPixelRatio(dpr);gl.setSiz
 addEventListener('resize',size);size();
 
 // looking around
-const links=[...document.querySelectorAll('#nav a')];let head=A(2)-1.1,vel=0,aim=A(2),idle=0,mx=0,my=0,lx=.5,ly=.5,drag=null,over=-1,inside=-1,go=0,goal=0,moved=0;
+const links=[...document.querySelectorAll('#nav a[data-go]')];let head=A(2)-1.1,vel=0,aim=A(2),idle=0,mx=0,my=0,lx=.5,ly=.5,drag=null,over=-1,inside=-1,go=0,goal=0,moved=0;
 const near=a=>a-Math.round((a-head)/6.28318)*6.28318;
 links.forEach((a,i)=>{a.onmouseenter=a.onfocus=()=>{if(inside<0){aim=near(A(i));idle=-4}}});
 cv.onpointerdown=e=>{if(inside>=0)return;drag=e.clientX;moved=0;cv.setPointerCapture(e.pointerId);cv.classList.add('drag')};
