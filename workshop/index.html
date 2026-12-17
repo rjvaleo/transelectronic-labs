@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build an AI agent that writes your status report | Transelectronic Labs</title>
+<meta name="description" content="One live workshop for people who run projects. Two sessions, January 28 and February 4, eight seats, $295 a person.">
+<link rel="canonical" href="https://transelectroniclabs.com/workshop/">
+<meta property="og:title" content="Build an AI agent that writes your status report">
+<meta property="og:description" content="One live workshop for people who run projects. Two sessions, eight seats, $295 a person.">
+<meta property="og:url" content="https://transelectroniclabs.com/workshop/">
+<meta property="og:image" content="https://transelectroniclabs.com/assets/share.jpg">
+<meta name="theme-color" content="#e6ebee">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="workshop.css?v=2">
+<script>
+if(/transelectroniclabs[.]com$/.test(location.hostname)){window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config","G-C206274WSE",{content_group:"Workshop"});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-C206274WSE";document.head.appendChild(s)}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="w"><a href="../">Transelectronic Labs</a><a href="#seat">$295, eight seats</a></header>
+<main id="main" class="w">
+
+<section class="top">
+  <h1>Build an AI agent that writes your status report</h1>
+  <div>
+    <p>One live workshop for people who run projects. You build an agent that reads the tickets and meeting notes, says what’s late, and shows where every line came from.</p>
+    <p class="facts">Thursdays, January 28 and February 4. Live on Zoom.</p>
+    <a class="buy" data-buy>Buy a seat, $295</a>
+  </div>
+</section>
+
+<section class="demo" aria-label="Example status report">
+  <div class="report">
+    <h2>The report</h2>
+    <p class="hint">Pick a line to see where it came from. This is a made-up project.</p>
+    <ul class="claims">
+      <li><button type="button" data-src="note"><span>Launch is still planned for February 8.</span></button></li>
+      <li><button type="button" data-src="t12"><span>The online booking form is finished.</span></button></li>
+      <li><button type="button" data-src="t15 note"><span>Text reminders are late. They were due January 20 and are now expected January 26.</span></button></li>
+      <li><button type="button" data-src="t18"><span>The insurance check is blocked. The vendor hasn’t sent a test login.</span></button></li>
+      <li><button type="button" data-src="t21"><span>Spanish translation is due January 29 and nobody owns it.</span></button></li>
+      <li><button type="button" data-src=""><span>Cost to date: not reported.</span></button></li>
+    </ul>
+  </div>
+  <div class="src">
+    <h2>What the agent read</h2>
+    <p class="hint">Four tickets and one meeting note</p>
+    <ul>
+      <li id="t12"><b>BK-12 Online booking form</b>Done. Due January 19.</li>
+      <li id="t15"><b>BK-15 Text reminders</b>In progress. Due January 20.</li>
+      <li id="t18"><b>BK-18 Insurance check</b>Blocked: waiting for the vendor’s test login. Due January 27.</li>
+      <li id="t21"><b>BK-21 Spanish translation</b>Not started. No owner. Due January 29.</li>
+      <li id="note"><b>Meeting note, January 21</b>Text reminders move to January 26. Launch stays February 8.</li>
+    </ul>
+    <p class="none" role="status"></p>
+  </div>
+</section>
+
+<section class="two">
+  <div>
+    <h2>Two sessions, two hours each</h2>
+    <div class="days">
+      <div><h3>Build it</h3><p><time datetime="2027-01-28T12:00-07:00">Thursday, January 28, noon to 2 PM Mountain.</time> You start with a practice project and leave with an agent that drafts the report and links each line to its source.</p></div>
+      <div><h3>Try to break it</h3><p>During the week, run it again and write down what it gets wrong. If your company allows it, try it on a real report.</p></div>
+      <div><h3>Make it hold up</h3><p><time datetime="2027-02-04T12:00-07:00">Thursday, February 4, noon to 2 PM Mountain.</time> We fix what went wrong, add checks for missing owners and dates, and make it say so when it doesn’t know.</p></div>
+    </div>
+  </div>
+  <aside class="box" id="seat">
+    <h2>One seat</h2>
+    <p class="price">$295</p>
+    <p>This covers one person for both sessions. It’s the price for the first group. The next one is $495.</p>
+    <ul>
+      <li>Eight people at most</li>
+      <li>The practice project and instructions are yours to keep</li>
+      <li>I’ll ask for your honest feedback at the end</li>
+    </ul>
+    <a class="buy" data-buy>Buy a seat, $295</a>
+    <p class="fine">You pay through PayPal, by card or PayPal account. If the workshop doesn’t run, you get a full refund.</p>
+  </aside>
+</section>
+
+<section class="low">
+  <div class="who">
+    <img src="me.jpg" alt="Richard J. Valeo" width="888" height="907" loading="lazy">
+    <div><h2>Taught by someone with the same job</h2><p>I’m Richard J. Valeo. I run delivery on a program with ten vendor teams, and I built the planning board they work from with AI. I’ve been a Scrum Master, agile coach or project lead since 2012.</p><p><a href="https://thedigitalpolymath.com/case-pi-dashboard.html">See the planning board</a> or <a href="https://thedigitalpolymath.com/agents/">read how I build agents</a>.</p></div>
+  </div>
+  <div>
+    <details><summary>Do I need to write code?</summary><p>No. You’ll write clear instructions and test the results.</p></details>
+    <details><summary>What do I need?</summary><p>A computer and a paid ChatGPT or Claude plan, about $20 a month. If your company only allows another tool, email me before you buy.</p></details>
+    <details><summary>Can I use my company’s data?</summary><p>You don’t need to. Everyone builds on the practice project. Check your company’s rules before using real tickets.</p></details>
+    <details><summary>Can you teach my whole team?</summary><p>Yes. A private half day for up to 12 people is $3,500, built around one of your own reports. <a href="mailto:rjvaleo@gmail.com?subject=Team%20workshop">Email me about a team session</a>.</p></details>
+  </div>
+</section>
+</main>
+<footer class="w"><span>Transelectronic Labs. Richard J. Valeo, Georgetown, Colorado</span><a href="mailto:rjvaleo@gmail.com">rjvaleo@gmail.com</a></footer>
+<script src="workshop.js?v=3"></script>
+</body>
+</html>

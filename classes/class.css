@@ -322,3 +322,11 @@ a.ex-i:hover span{text-decoration:underline}
 .fmt li{background:var(--pale);border-radius:8px;padding:7px 12px;font-size:16px}
 .t-hero .offer{margin:18px 0 20px!important}
 .cl .cd{font-weight:650;color:var(--deep);margin-top:6px}
+
+/* one-click checkout */
+.buy{display:flex;flex-direction:column;align-self:center}
+.buy label{margin-bottom:8px}
+.buy-go{display:block;text-align:center;background:var(--peri);color:var(--ink);text-decoration:none;border-radius:999px;padding:19px 30px;font-weight:700;font-size:21px;margin:4px 0 14px}
+.buy-go:hover{background:#b0baff}
+.soon{opacity:.55;pointer-events:none}
+.soon::after{content:" (checkout opens soon)";font-weight:500;font-size:.75em}
